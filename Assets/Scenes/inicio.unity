@@ -495,7 +495,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2441945461423636791, guid: f31244701d74f4944a7628099b5c35cb, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 328.785
+      value: 8.07
       objectReference: {fileID: 0}
     - target: {fileID: 2441945461423636791, guid: f31244701d74f4944a7628099b5c35cb, type: 3}
       propertyPath: m_LocalPosition.z
@@ -573,8 +573,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::caminar
   speed: 5
+  runSpeed: 9
   rotationSpeed: 200
   gravity: -9.81
+  jumpHeight: 1.5
   x: 0
   y: 0
 --- !u!4 &4681842970901935130 stripped
